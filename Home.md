@@ -12,7 +12,7 @@ For all things SW-Dev.
 
 ## Essential Tools
 
-**| [Git & Github](https://github.com/RichardForshaw) | [Essential Setup](github-config) | [Commands](github-commands) |**
+**| [Git & Github](https://github.com/RichardForshaw) | [Essential Setup](github-essential-setup) | [Commands](github-commands) |**
 
 
 
