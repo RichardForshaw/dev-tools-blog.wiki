@@ -6,5 +6,9 @@ For all things SW-Dev.
 
 **| [Ubuntu](http://www.ubuntu.com/download) | [VM Setup](Install-Setup-Ubuntu) | [Tricks & Useful Commands](Ubuntu-Commands) |**
 
+## Frameworks& Platforms
+
+**| [PostgreSQL v9.3](http://www.postgresql.org/docs/9.3/static/tutorial-start.html) | [Installation/Setup](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04) | Version 9.3 installed with Ubuntu 14 |
+
 
 
