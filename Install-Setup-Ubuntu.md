@@ -25,7 +25,7 @@ There are a couple of options on Networking. I generally use two:
 
 This is straightforward - download the necessary ISO from the ubuntu website and 'load it' into the appropriate drive in Settings->Storage. Then start the VM. It will load the ISO and run the installer.
 
-_<ToDo: List any specific settings>_
+_\<ToDo: List any specific settings\>_
 
 
 
