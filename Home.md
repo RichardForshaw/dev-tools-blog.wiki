@@ -14,6 +14,7 @@ For all things SW-Dev.
 ## Essential Tools
 
 **| [Git & Github](https://github.com/RichardForshaw) | [Essential Setup](github-essential-setup) | [Commands](github-commands) |**  
+**| [The IPython Debugger](https://pypi.python.org/pypi/ipdb) | [Essential Commands](python-debugging-commands) |** 
 **| Virtual Environment Management | [AutoEnv](https://github.com/kennethreitz/autoenv) and [VirtualEnv](https://virtualenvwrapper.readthedocs.org/en/latest/) | [Info and Gotchas](virtualenvs-info-gotchas) |**
 
 
