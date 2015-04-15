@@ -17,5 +17,19 @@ We assume that you have already cloned the github account. If not:
 
 `git clone ssh:url-of-project`
 
+Then tell Heroku that you want to add a remote for your repo:
+
+`heroku git:remote -a <heroku-app-name> -r <remote-repo-identifier>`
+
+_(Note this essentially is the same as doing the following, where the remote-repo-identifier is heroku-test:)_
+
+`git remote add heroku-test git@heroku.com:${PROJECT}-test.git`
+
+Now, if you wish to push the master branch to the test server, run:
+
+`git push heroku-test master`
+
+and likewise for the heroku production server.
+
 
 
