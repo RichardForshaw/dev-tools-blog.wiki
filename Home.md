@@ -9,7 +9,7 @@ For all things SW-Dev.
 
 ## Frameworks & Platforms
 
-**| [PostgreSQL v9.3](http://www.postgresql.org/docs/9.3/static/tutorial-start.html) | [Installation/Setup](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04) | Version 9.3 installed with Ubuntu 14 |**
+**| [PostgreSQL v9.3](http://www.postgresql.org/docs/9.3/static/tutorial-start.html) | [Installation/Setup](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-14-04) | [Essential Commands](Postgres-essential-commands) | _Note:_ Version 9.3 installed with Ubuntu 14 |**
 
 ## Essential Tools
 
