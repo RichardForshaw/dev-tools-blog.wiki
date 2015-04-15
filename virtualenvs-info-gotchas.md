@@ -18,5 +18,6 @@ Similar to VirtualEnv but for managing your command shell environment. It allows
 
 **Installation Gotcha**: The documentation fails to mention that it installs a script to `/usr/local/bin/activate.sh` which you need to reference in your bashrc. If you don't do this it won't work!!!
 
+**Usage Gotcha**: AutoEnv overrides the `cd` command, so if you rely on your own override be careful. It also means that it might not work for pushd/popd. I've not tested this yet. It also only invokes environment changes when it encounters a ".env" file, so if you cd _up and out_ of that directory, it _does not deactivate the environment_!!!
 
 
