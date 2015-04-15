@@ -1,0 +1,22 @@
+# Virtual Environments: Info and Gotchas
+
+## VirtualEnv & VirtualEnvWrapper
+
+VirtualEnv is a virtual environment manager for developing python projects. It allows you to create isolated python environments so you can work on multiple project without getting your packages and dependencies tangled. [VirtualEnvWrapper](https://virtualenvwrapper.readthedocs.org/en/latest/) is a set of extensions to this module which aligns the functions to your development workflow.
+
+Essentially:
+
+1. Create a new environment with `mkvirtualenv`
+1. Make sure you are working on your env with `workon \<myenv\>`
+1. Install packages with pip
+1. Show the packages you are using with `lssitepackages`
+1. Exit your environment with `deactivate`
+
+## AutoEnv
+
+Similar to VirtualEnv but for managing your command shell environment. It allows you to put a ".env" file in a directory which defines the environment specification for working in that directory and subdirectories.
+
+**Installation Gotcha**: The documentation fails to mention that it installs a script to `/usr/local/bin/activate.sh` which you need to reference in your bashrc. If you don't do this it won't work!!!
+
+
+
