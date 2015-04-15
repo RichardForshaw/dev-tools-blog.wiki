@@ -31,5 +31,10 @@ Now, if you wish to push the master branch to the test server, run:
 
 and likewise for the heroku production server.
 
+More verbose information is [here](https://devcenter.heroku.com/articles/collab).
+
+## Deploying
+
+Read [Deploying to Heroku with Git](https://devcenter.heroku.com/articles/git).
 
 
