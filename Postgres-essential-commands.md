@@ -23,3 +23,7 @@ This will prompt to set a password that you can set as blank
 At a psql prompt:
 
 `GRANT ALL PRIVILEGES ON DATABASE mydb TO myuser;`
+
+### Passwordless login with Django/psycopg2
+
+If you get wierd results using a blank username/password, read [this](http://stackoverflow.com/questions/11192134/connect-to-a-db-using-psycopg2-without-password)
