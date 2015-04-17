@@ -22,8 +22,9 @@ Then tell Heroku that you want to add a remote for your repo:
 `heroku git:remote -a <heroku-app-name> -r <remote-repo-identifier>`
 
 _(Note this essentially is the same as doing the following, where the remote-repo-identifier is heroku-test:)_
+Don't use SSH, use HTTPS instead as Heroku doesn't allow for SSH
 
-`git remote add heroku-test git@heroku.com:${PROJECT}-test.git`
+`git remote add heroku-test https://git.heroku.com/{PROJECT}-test.git`
 
 Now, if you wish to push the master branch to the test server, run:
 
