@@ -19,7 +19,7 @@ For all things SW-Dev.
 
 ## Using Open Source
 
-** [Cloning and modifying Git projects](Clone-and-modify-a-Git-project) **
+**[Cloning and modifying Git projects](Clone-and-modify-a-Git-project)**
 
 
 
