@@ -27,5 +27,10 @@ This is straightforward - download the necessary ISO from the ubuntu website and
 
 _\<ToDo: List any specific settings\>_
 
+## Get essential services working
+
+*Samba*
+
+`sudo ufw allow Samba`
 
 
