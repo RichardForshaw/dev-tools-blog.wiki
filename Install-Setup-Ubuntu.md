@@ -51,7 +51,8 @@ To allow access from your subnet: `sudo ufw allow from <subnet-X.Y.Z>.0/24`
 
 Edit the name in `/etc/hostname` and `/etc/hosts` and restart.
 
-#### Give yourself a normal user login
+#### Give yourself a normal user login, wigth sudo power
 
 `sudo adduser <newname>`
+`sudo adduser <newname> sudo`
 
