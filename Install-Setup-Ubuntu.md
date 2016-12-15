@@ -29,8 +29,29 @@ _\<ToDo: List any specific settings\>_
 
 ## Get essential services working
 
+#### Remote access
+Make sure you can log in. If you are using networking option 1 above, then you might need to enable the second interface by adding the following line to `/etc/network/interfaces`:
+```
+auto eth1
+iface eth1 inet dhcp
+```
+
+Then you can run `ifup eth1`
+
+If you still can't access via putty, then see if you are running ufw (`sudo ufw status`)
+To allow access from your subnet: `sudo ufw allow from <subnet-X.Y.Z>.0/24`
+
 *Samba*
 
 `sudo ufw allow Samba`
 
+## Other
+
+#### Set a name
+
+Edit the name in `/etc/hostname` and `/etc/hosts` and restart.
+
+#### Give yourself a normal user login
+
+`sudo adduser <newname>`
 
