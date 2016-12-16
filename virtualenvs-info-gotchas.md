@@ -16,8 +16,8 @@ Essentially:
 1. Make sure you install both virtualenvwrapper with `apt-get` and `pip install`
 2. Make sure you put `source /<location>/virtualenvwrapper.sh` in your .bashrc
 3. Make sure you put `/usr/lib/<pythonlocation>/dist-packages/` in your `PYTHONPATH` before running any virtualenv commands
-4. If you have *recently upreaded python* from less than version 2.7.6, make sure you do the following:
-  1. Make sure you have the *right pip*!!. Python >2.7.5 comes with its own pip, so you will need to uninstall the 'external' pip: `sudo apt-get remove python-pip`
+4. If you have **recently upreaded python** from less than version 2.7.6, make sure you do the following:
+  1. Make sure you have the **right pip**!!. Python >2.7.5 comes with its own pip, so you will need to uninstall the 'external' pip: `sudo apt-get remove python-pip`
   2. Make sure you have the latest PIP running (i.e. the one from your upgrade). If not, run `easy_install pip`
   3. Make sure you have the latest virtualenvwrapper python libraries: `pip install virtualenvwrapper`. Virtualenvwrapper needs the shell scripts AND the python libraries. If not when it makes the new environment it won't install you latest python version in the environment and you will get all sorts of installation headaches.
 
