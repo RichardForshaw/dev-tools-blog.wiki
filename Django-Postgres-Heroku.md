@@ -17,3 +17,20 @@ cd Python-2.7.12.tgz
 ./configure
 make install
 ```
+## Upgrade to latest PostGres if required
+
+Stop current postgres instance:
+```
+sudo /etc/init.d/postgresql stop
+```
+
+Get the latest. To do this you will need to add a PostGres repo to the apt sourceslist. These instructions are for Ubuntu14:
+
+```
+sudo sh -c 'echo "deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main" >> /etc/apt/sources.list.d/pgdg.list'
+wget -q https://www.postgresql.org/media/keys/ACCC4CF8.asc -O - | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install postgresql postgresql-contrib
+```
+
+
