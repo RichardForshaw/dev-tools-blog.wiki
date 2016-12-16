@@ -33,4 +33,15 @@ sudo apt-get update
 sudo apt-get install postgresql postgresql-contrib
 ```
 
+To upgrade freom the old running version, do the following:
+```
+sudo /etc/init.d/postgresql stop
+sudo pg_dropcluster --stop <oldversionnum> main
+sudo /etc/init.d/postgresql start
+```
+
+Check which clusters are running with `sudo pg_lsclusters`
+
+You might need to edit the `/etc/postgresql/<newversion>/main/postgresql.conf` file to change the port to 5432, otherwise django won't connect to it.
+
 
