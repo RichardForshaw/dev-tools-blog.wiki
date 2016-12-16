@@ -12,6 +12,11 @@ Essentially:
 1. Show the packages you are using with `lssitepackages`
 1. Exit your environment with `deactivate`
 
+#### Gotchas
+1. Make sure you install both virtualenvwrapper with `apt-get` and `pip install`
+2. Make sure you put `source /<location>/virtualenvwrapper.sh` in your .bashrc
+3. Make sure you put `/usr/lib/<pythonlocation>/dist-packages/` in your `PYTHONPATH` before running any virtualenv commands
+
 ## AutoEnv
 
 Similar to VirtualEnv but for managing your command shell environment. It allows you to put a ".env" file in a directory which defines the environment specification for working in that directory and subdirectories.
