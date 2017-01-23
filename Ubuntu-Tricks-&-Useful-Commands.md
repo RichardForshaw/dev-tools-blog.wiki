@@ -4,6 +4,7 @@
 |---------------|---------|--------------|
 | List all users | `lastlog` | Shows all users and when they last logged in |
 | Enable Samba   | Edit /etc/samba/smb.conf<br>Add user with `sudo smbpasswd -a user`<br>Ensure service is started: `sudo service smbd restart` | Enables you to access files from your host OS |
+| Set the clock from ntp time | `sudo ntpdate pool.ntp.org` | Sets your clock according to the time/date from pool.ntp.org |
 
 
 ### Allow samba acces to your files
